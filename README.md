@@ -4,7 +4,7 @@ A Minesweeper game made using C++ and Raylib.
 
 Compiling (in terminal)
 
-g++ main.cpp -o minesweeper.exe -lraylib -lopengl32 -lgdi32 -lwinmm
+g++ tiles_logic.cpp -o minesweeper.exe -lraylib -lopengl32 -lgdi32 -lwinmm
 
 About
 
